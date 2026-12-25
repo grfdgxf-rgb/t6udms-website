@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>โรงเรียนมัธยมเทศบาล ๖ นครอุดรธานี — T6UDMS</title>
+  <meta
+    name="description"
+    content="โรงเรียนมัธยมเทศบาล ๖ นครอุดรธานี (T6UDMS) สำนักการศึกษา เทศบาลนครอุดรธานี โรงเรียนแห่งการเรียนรู้ตลอดชีวิต ตามหลักปรัชญาของเศรษฐกิจพอเพียง"
+  />
+  <meta property="og:title" content="โรงเรียนมัธยมเทศบาล ๖ นครอุดรธานี — T6UDMS" />
+  <meta
+    property="og:description"
+    content="โรงเรียนมัธยมเทศบาล ๖ นครอุดรธานี (T6UDMS) สำนักการศึกษา เทศบาลนครอุดรธานี โรงเรียนแห่งการเรียนรู้ตลอดชีวิต ตามหลักปรัชญาของเศรษฐกิจพอเพียง"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/crest.jpg" />
+  <link rel="icon" type="image/jpeg" href="assets/crest.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a href="#main" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="T6UDMS Home">
+        <span class="brand-crest">
+          <img src="assets/crest.jpg" alt="ตราโรงเรียนมัธยมเทศบาล ๖ นครอุดรธานี" />
+        </span>
+        <span class="brand-text">
+          <strong class="brand-code">T6UDMS</strong>
+          <span class="brand-name" data-i18n="brandShort">มัธยมเทศบาล ๖ นครอุดรธานี</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about" data-i18n="navAbout">เกี่ยวกับ</a>
+        <a href="#programs" data-i18n="navPrograms">หลักสูตร</a>
+        <a href="#news" data-i18n="navNews">ข่าวสาร</a>
+        <a href="#people" data-i18n="navPeople">บุคลากร</a>
+        <a href="#contact" data-i18n="navContact">ติดต่อ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="th" aria-pressed="true">TH</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a
+          href="https://udn6.aimedia.co.th/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm nav-cta"
+        >
+          <span data-i18n="navGrades">เช็คเกรด</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17L17 7M9 7h8v8" />
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="เปิดเมนู"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#about" class="mobile-link" data-i18n="navAbout">เกี่ยวกับ</a>
+        <a href="#programs" class="mobile-link" data-i18n="navPrograms">หลักสูตร</a>
+        <a href="#news" class="mobile-link" data-i18n="navNews">ข่าวสาร</a>
+        <a href="#people" class="mobile-link" data-i18n="navPeople">บุคลากร</a>
+        <a href="#contact" class="mobile-link" data-i18n="navContact">ติดต่อ</a>
+        <div class="mobile-drawer-footer">
+          <a
+            href="https://udn6.aimedia.co.th/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            <span data-i18n="quickGrades">เช็คเกรดออนไลน์</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">ครบรอบ 50 ปี · พ.ศ. 2519 – 2569</span>
+          </p>
+
+          <h1 class="hero-title" data-i18n="heroTitle">
+            โรงเรียนมัธยมเทศบาล ๖<br />นครอุดรธานี
+          </h1>
+
+          <p class="hero-affiliation" data-i18n="heroAffiliation">
+            สำนักการศึกษา เทศบาลนครอุดรธานี · T6UDMS Education for the Future
+          </p>
+
+          <p class="hero-lead" data-i18n="heroVision">
+            โรงเรียนแห่งการเรียนรู้ตลอดชีวิต ตามหลักปรัชญาของเศรษฐกิจพอเพียง สู่โลกอนาคตอย่างมีความสุข
+          </p>
+
+          <div class="hero-actions">
+            <a href="#programs" class="btn btn-primary">
+              <span data-i18n="heroCtaPrimary">ดูหลักสูตรที่เปิดสอน</span>
+            </a>
+            <a
+              href="http://www.register.in.th/index.php?school_id=41144371"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              <span data-i18n="heroCtaSecondary">รับสมัครนักเรียนออนไลน์</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" />
+              </svg>
+            </a>
+          </div>
+
+          <dl class="hero-meta">
+            <div>
+              <dt data-i18n="metaFoundedLabel">ก่อตั้ง</dt>
+              <dd data-i18n="metaFoundedVal">1 มิ.ย. 2519</dd>
+            </div>
+            <div>
+              <dt data-i18n="metaLevelsLabel">ระดับชั้น</dt>
+              <dd data-i18n="metaLevelsVal">ม.1 – ม.6</dd>
+            </div>
+            <div>
+              <dt data-i18n="metaAreaLabel">พื้นที่</dt>
+              <dd data-i18n="metaAreaVal">39 ไร่ 3 งาน 20 ตร.ว.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="emblem-stage">
+            <div class="emblem-ring ring-outer" aria-hidden="true"></div>
+            <div class="emblem-ring ring-inner" aria-hidden="true"></div>
+            <div class="emblem-circle">
+              <img src="assets/crest.jpg" alt="ตราสัญลักษณ์โรงเรียนมัธยมเทศบาล ๖ นครอุดรธานี" />
+            </div>
+            <div class="emblem-caption">
+              <span class="caption-motto" data-i18n="heroMotto">เรียนดี สามัคคี มีวินัย</span>
+              <span class="caption-sub" data-i18n="heroIdentity">ชาวอินทนิล · สีประจำโรงเรียน ม่วง-ขาว</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Access Strip -->
+    <section class="quick-strip" aria-label="ทางลัดสำคัญ">
+      <div class="container">
+        <div class="quick-grid" id="quickLinks"></div>
+      </div>
+    </section>
+
+    <!-- About / Vision & Mission -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-intro reveal">
+            <p class="section-kicker" data-i18n="aboutKicker">เกี่ยวกับโรงเรียน</p>
+            <h2 class="section-title" data-i18n="aboutTitle">
+              ครูสร้างนวัตกรรม<br />ผู้เรียนสร้างอนาคต
+            </h2>
+            <p class="body-text" data-i18n="aboutHistory">
+              โรงเรียนมัธยมเทศบาล ๖ นครอุดรธานี ก่อตั้งเมื่อวันที่ 1 มิถุนายน พ.ศ. 2519 ในชื่อเดิม
+              “โรงเรียนเทศบาล 6 ไลออนส์อุทิศ” ด้วยความร่วมมือกับสโมสรไลออนส์ ก่อนขยายการเปิดสอนสู่ระดับมัธยมศึกษา
+              และเปลี่ยนชื่อเป็นโรงเรียนมัธยมเทศบาล 6 นครอุดรธานี เมื่อวันที่ 14 ธันวาคม พ.ศ. 2554
+            </p>
+            <blockquote class="vision-quote">
+              <p data-i18n="visionQuoteTh">
+                “โรงเรียนแห่งการเรียนรู้ตลอดชีวิต ตามหลักปรัชญาของเศรษฐกิจพอเพียง สู่โลกอนาคตอย่างมีความสุข”
+              </p>
+              <footer lang="en">
+                The School of life long learning contentedly according to the philosophy of sufficiency economy to the modern world
+              </footer>
+            </blockquote>
+
+            <div class="about-links">
+              <button type="button" class="text-link" id="openHistoryBtn">
+                <span data-i18n="readHistory">อ่านประวัติและอาคารสถานที่</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+              <a
+                href="https://www.t6udms.ac.th/datashow_19747"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                <span data-i18n="schoolSong">เพลงโรงเรียน</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="missions-panel reveal">
+            <div class="panel-head">
+              <h3 data-i18n="missionTitle">พันธกิจ 6 ประการ</h3>
+              <span class="panel-meta" lang="en">Mission</span>
+            </div>
+            <ol class="mission-list" id="missionList"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Programs -->
+    <section class="section section-muted" id="programs">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="programsKicker">หลักสูตรที่เปิดสอน</p>
+            <h2 class="section-title" data-i18n="programsTitle">แผนการเรียน ม.1 – ม.6</h2>
+          </div>
+
+          <div class="segmented" role="tablist" aria-label="เลือกระดับชั้น">
+            <button
+              type="button"
+              id="tab-lower"
+              class="seg-btn is-active"
+              role="tab"
+              aria-selected="true"
+              aria-controls="programsGrid"
+              tabindex="0"
+              data-level="lower"
+              data-i18n="tabLower"
+            >
+              ม.ต้น (ม.1–ม.3)
+            </button>
+            <button
+              type="button"
+              id="tab-upper"
+              class="seg-btn"
+              role="tab"
+              aria-selected="false"
+              aria-controls="programsGrid"
+              tabindex="-1"
+              data-level="upper"
+              data-i18n="tabUpper"
+            >
+              ม.ปลาย (ม.4–ม.6)
+            </button>
+          </div>
+        </div>
+
+        <div class="programs-grid" id="programsGrid" role="tabpanel" aria-labelledby="tab-lower"></div>
+
+        <div class="section-foot reveal">
+          <a
+            href="https://www.t6udms.ac.th/_files_school/41144371/data/41144371_1_20240122-155946.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+          >
+            <span data-i18n="downloadCurriculum">ดาวน์โหลดรายละเอียดหลักสูตร (PDF)</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- News & Activities -->
+    <section class="section" id="news">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="newsKicker">อัปเดตล่าสุด · ปีการศึกษา 2569</p>
+            <h2 class="section-title" data-i18n="newsTitle">ข่าวสารและกิจกรรม</h2>
+          </div>
+
+          <div class="filter-tabs" role="group" aria-label="หมวดหมู่ข่าวสาร">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="filterAll">ทั้งหมด</button>
+            <button type="button" class="filter-btn" data-filter="announcement" aria-pressed="false" data-i18n="filterAnnouncement">ประกาศ</button>
+            <button type="button" class="filter-btn" data-filter="activity" aria-pressed="false" data-i18n="filterActivity">กิจกรรม</button>
+            <button type="button" class="filter-btn" data-filter="newsletter" aria-pressed="false" data-i18n="filterNewsletter">จดหมายข่าว</button>
+          </div>
+        </div>
+
+        <div class="news-list reveal" id="newsList"></div>
+
+        <div class="section-foot reveal">
+          <a
+            href="https://www.t6udms.ac.th/news"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+          >
+            <span data-i18n="viewAllNews">ดูข่าวประชาสัมพันธ์ทั้งหมด</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" />
+            </svg>
+          </a>
+          <a
+            href="https://www.t6udms.ac.th/gallery"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+          >
+            <span data-i18n="viewAllGallery">ภาพกิจกรรมทั้งหมด</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Executives & Departments -->
+    <section class="section section-muted" id="people">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker" data-i18n="peopleKicker">ผู้บริหารและบุคลากร</p>
+            <h2 class="section-title" data-i18n="peopleTitle">คณะผู้บริหารสถานศึกษา</h2>
+          </div>
+          <a
+            href="https://www.t6udms.ac.th/executives"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+          >
+            <span data-i18n="viewExecutives">ดูทำเนียบผู้บริหาร</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="exec-grid reveal" id="execGrid"></div>
+
+        <div class="departments-block reveal">
+          <div class="dept-head">
+            <h3 data-i18n="deptTitle">กลุ่มสาระการเรียนรู้</h3>
+            <span data-i18n="deptSubtitle">8 กลุ่มสาระฯ และกลุ่มกิจกรรมพัฒนาผู้เรียน</span>
+          </div>
+          <div class="dept-pills" id="deptPills"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="section-kicker" data-i18n="contactKicker">ติดต่อโรงเรียน</p>
+            <h2 class="section-title" data-i18n="contactTitle">ช่องทางการติดต่อ</h2>
+
+            <dl class="contact-list">
+              <div>
+                <dt data-i18n="addressLabel">ที่อยู่</dt>
+                <dd data-i18n="addressValue">
+                  237/4 ถนนอุดรดุษฎี ตำบลหมากแข้ง อำเภอเมืองอุดรธานี จังหวัดอุดรธานี 41000
+                </dd>
+              </div>
+              <div>
+                <dt data-i18n="phoneLabel">โทรศัพท์</dt>
+                <dd><a href="tel:042223565">042 223 565</a></dd>
+              </div>
+              <div>
+                <dt>Facebook</dt>
+                <dd class="social-links">
+                  <a href="https://www.facebook.com/t6udon" target="_blank" rel="noopener noreferrer">
+                    facebook.com/t6udon
+                  </a>
+                  <span aria-hidden="true">·</span>
+                  <a
+                    href="https://www.facebook.com/profile.php?id=61565034943727"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="fbPage"
+                  >
+                    เพจประชาสัมพันธ์ (ผู้ติดตาม ~10K)
+                  </a>
+                </dd>
+              </div>
+            </dl>
+
+            <div class="contact-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&amp;query=17.42555795910138,102.7821226783965"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <span data-i18n="openMaps">เปิดแผนที่นำทาง</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </a>
+              <a
+                href="https://www.t6udms.ac.th/complain"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost"
+              >
+                <span data-i18n="complainLink">รับเรื่องร้องเรียน</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame reveal">
+            <iframe
+              title="แผนที่โรงเรียนมัธยมเทศบาล ๖ นครอุดรธานี"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=17.42555795910138,102.7821226783965&amp;z=16&amp;output=embed"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-crest brand-crest-sm">
+            <img src="assets/crest.jpg" alt="" />
+          </span>
+          <div>
+            <strong data-i18n="heroTitleInline">โรงเรียนมัธยมเทศบาล ๖ นครอุดรธานี</strong>
+            <p data-i18n="footerAffiliation">สำนักการศึกษา เทศบาลนครอุดรธานี · 237/4 ถนนอุดรดุษฎี อ.เมือง จ.อุดรธานี</p>
+          </div>
+        </div>
+
+        <div class="footer-cols">
+          <div>
+            <h3 data-i18n="footerMenu1">โรงเรียน</h3>
+            <ul>
+              <li><a href="https://www.t6udms.ac.th/datashow_19743" target="_blank" rel="noopener noreferrer" data-i18n="linkHistory">ประวัติโรงเรียน</a></li>
+              <li><a href="https://www.t6udms.ac.th/building" target="_blank" rel="noopener noreferrer" data-i18n="linkBuilding">อาคารสถานที่</a></li>
+              <li><a href="https://www.t6udms.ac.th/school-board" target="_blank" rel="noopener noreferrer" data-i18n="linkBoard">คณะกรรมการสถานศึกษา</a></li>
+              <li><a href="https://www.t6udms.ac.th/students-committee" target="_blank" rel="noopener noreferrer" data-i18n="linkStudentCouncil">คณะกรรมการนักเรียน</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="footerMenu2">บริการออนไลน์</h3>
+            <ul>
+              <li><a href="https://udn6.aimedia.co.th/" target="_blank" rel="noopener noreferrer" data-i18n="quickGrades">เช็คเกรดออนไลน์</a></li>
+              <li><a href="http://www.register.in.th/index.php?school_id=41144371" target="_blank" rel="noopener noreferrer" data-i18n="quickAdmission">รับสมัครนักเรียน</a></li>
+              <li><a href="https://www.t6udms.ac.th/documentschool" target="_blank" rel="noopener noreferrer" data-i18n="quickDocs">ดาวน์โหลดเอกสาร</a></li>
+              <li><a href="https://www.t6udms.ac.th/oit_2568" target="_blank" rel="noopener noreferrer">ITA 2568</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="footerMenu3">เพิ่มเติม</h3>
+            <ul>
+              <li><a href="https://www.t6udms.ac.th/alumni" target="_blank" rel="noopener noreferrer" data-i18n="linkAlumni">รายชื่อศิษย์เก่า</a></li>
+              <li><a href="https://www.t6udms.ac.th/workteacher" target="_blank" rel="noopener noreferrer" data-i18n="linkWorkTeacher">ผลงานอาจารย์</a></li>
+              <li><a href="https://www.t6udms.ac.th/workstudent" target="_blank" rel="noopener noreferrer" data-i18n="linkWorkStudent">ผลงานนักเรียน</a></li>
+              <li><a href="https://www.t6udms.ac.th/" target="_blank" rel="noopener noreferrer" data-i18n="linkOriginalSite">เว็บไซต์ทางการเดิม</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footerCopy">
+          โรงเรียนมัธยมเทศบาล ๖ นครอุดรธานี · ข้อมูลอ้างอิงจากเว็บไซต์ทางการ t6udms.ac.th
+        </p>
+        <p class="footer-stats" data-i18n="footerStats">
+          อัปเดตล่าสุด 04/12/2569 · ผู้เข้าชม 377,545 · เข้าชมทั้งหมด 1,859,710
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Clean History & Campus Modal -->
+  <div class="modal-backdrop" id="historyModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="historyModalTitle">
+      <div class="modal-head">
+        <div>
+          <p class="section-kicker" data-i18n="modalKicker">ประวัติและสถานที่</p>
+          <h2 id="historyModalTitle" data-i18n="modalTitle">กว่า 50 ปี แห่งการสร้างอนาคต</h2>
+        </div>
+        <button type="button" class="modal-close" id="closeHistoryBtn" aria-label="ปิดหน้าต่าง">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <ul class="timeline" id="historyTimeline"></ul>
+
+        <div class="campus-section">
+          <h3 data-i18n="campusTitle">อาคารและสถานที่สำคัญ</h3>
+          <div class="campus-tags" id="campusTags"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="detail-backdrop" id="detailBackdrop" hidden>
+    <section class="detail-panel" id="detailPanel" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <div class="detail-toolbar">
+        <p id="detailBreadcrumb" class="detail-breadcrumb"></p>
+        <button type="button" id="detailClose" class="detail-close" aria-label="ปิดหน้ารายละเอียด">×</button>
+      </div>
+      <div class="detail-content">
+        <div id="detailHero" class="detail-hero" hidden></div>
+        <p id="detailBadge" class="detail-badge" hidden></p>
+        <h2 id="detailTitle"></h2>
+        <p id="detailSubtitle" class="detail-subtitle" hidden></p>
+        <dl id="detailMeta" class="detail-meta" hidden></dl>
+        <div id="detailBody" class="detail-body"></div>
+      </div>
+      <div class="detail-actions">
+        <a id="detailPrimaryAction" class="detail-primary" hidden></a>
+        <div class="detail-navigation">
+          <button type="button" id="detailPrevBtn"><span>ก่อนหน้า</span></button>
+          <button type="button" id="detailNextBtn"><span>ถัดไป</span></button>
+          <button type="button" id="detailCopyBtn"><span>คัดลอกลิงก์</span></button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div id="toast" class="site-toast" role="status" aria-live="polite" hidden></div>
+  <script src="details.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
